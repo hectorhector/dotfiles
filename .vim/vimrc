@@ -1,0 +1,55 @@
+" hector's .vimrc www.hec.to/r
+
+" VIM CONFIG
+set nocompatible            " disable compatibility mode with vi
+set autoread                " automatically update file when updated from outside of vim
+set langmenu=en
+set encoding=utf8
+set wildignore=*.o,*~,*.pyc " ignore binaries
+
+" COLORS
+syntax enable
+set background=dark
+colorscheme gruvbox
+
+" WHITESPACE
+set tabstop=4       " number of visual spaces per TAB
+set softtabstop=4   " number of spaces in tab when editing
+set expandtab       " tabs are spaces
+
+" INDENTATION
+set shiftwidth=4    " indents are 4 spaces
+set autoindent      " enable auto indent
+set smartindent     " know how to indent C/C++
+
+" FORMATTING
+autocmd FileType * set formatoptions-=cro " disable auto-commenting next line
+
+" Navigation
+set backspace=eol,start,indent
+
+" UI
+set number	        " show line number
+set showcmd         " show command in bottom bar
+set cursorline      " highlight current line
+set ruler           " show current position in the bottom-right
+set cmdheight=1     " height of the command bar
+filetype indent on  " load filetype-specific indent files
+set wildmenu        " visual autocomplete for command menu
+set lazyredraw      " redraw only when we need to
+set showmatch       " highlight matching [{()}]
+set foldcolumn=1    " add some buffer to the left
+set laststatus=2    " always show the status line
+
+" SEARCH
+set incsearch       " search as characters are entered
+set hlsearch        " highlight matches
+set smartcase
+
+" PLUGINS
+call plug#begin()
+
+" List your plugins here
+Plug 'vim-airline/vim-airline'
+
+call plug#end()
